@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FAF8F5"/>
+  <path d="M0 0h18v630H0z" fill="#3E5C76"/>
+  <circle cx="1000" cy="315" r="220" fill="#F0EBE3"/>
+  <circle cx="1000" cy="315" r="174" fill="none" stroke="#E2DCD2" stroke-width="2"/>
+  <circle cx="1000" cy="315" r="128" fill="none" stroke="#E2DCD2" stroke-width="2"/>
+  <rect x="828" y="185" width="344" height="260" rx="18" fill="#3E5C76"/>
+  <path d="M900 250h30l37 99 37-99h30l-53 137h-28z" fill="#FAF8F5"/>
+  <circle cx="1075" cy="370" r="13" fill="#B7794F"/>
+  <text x="90" y="145" fill="#5E6573" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="5">DEVELOPER PORTFOLIO</text>
+  <text x="86" y="270" fill="#2B303A" font-family="Georgia, serif" font-size="78">Vaishnavi</text>
+  <text x="86" y="365" fill="#2B303A" font-family="Georgia, serif" font-size="78">Padmawar</text>
+  <path d="M90 415h82" stroke="#B7794F" stroke-width="6" stroke-linecap="round"/>
+  <text x="90" y="475" fill="#5E6573" font-family="Arial, sans-serif" font-size="27">Reliable, well-structured web applications</text>
+  <text x="90" y="518" fill="#5E6573" font-family="Arial, sans-serif" font-size="27">from idea to deployment.</text>
+</svg>
